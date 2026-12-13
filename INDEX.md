@@ -1,5 +1,7 @@
 # Reference index
 
+**Try the examples:** [Design-Space Lab](lab/README.md) includes switchable themes, controls, and motion snippets.
+
 **Starting a new website?** Read the [general website design playbook](research/future-website-design-playbook.md) first. The AudiaOne studies are project-specific examples, not the default for other sites.
 
 ## Landing page
