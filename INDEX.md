@@ -28,3 +28,17 @@
 
 - [Mobbin · Shipped screens and flows](references/mobbin-shipped-screens-and-flows.md)
 - [Awwwards · Visual and interaction discovery](references/awwwards-visual-and-interaction-discovery.md)
+
+## Notable website studies
+
+[Compare all nine designs](comparisons/notable-websites.md).
+
+- [Apple iPhone](references/apple-iphone.md) · Product showcase
+- [Stripe](references/stripe-payment-platform.md) · B2B product marketing
+- [Notion](references/notion-homepage.md) · Product storytelling
+- [Airbnb](references/airbnb-discovery.md) · Search-first marketplace
+- [Patagonia](references/patagonia-homepage.md) · Editorial ecommerce
+- [Google Arts & Culture](references/google-arts-culture.md) · Visual discovery
+- [The Pudding: This Is a Teenager](references/the-pudding-this-is-a-teenager.md) · Data storytelling
+- [Bruno Simon](references/bruno-simon-portfolio.md) · Experimental interaction
+- [GOV.UK](references/gov-uk-homepage.md) · Task-first navigation
