@@ -1,9 +1,10 @@
 # Design-Space Lab
 
-A static website playground with six original theme directions, ten small component and motion examples, live theme and viewport controls, and self-contained HTML/CSS snippets. The HTML is independent of any service and uses no third-party dependencies.
+A static reference workbench with **100 original entries**: 24 theme specimens, 16 annotated page layouts, 20 buttons, 20 controls, and 20 motion studies.
 
-## Open
+- [View the catalogue and reference sources](CATALOGUE.md)
+- [Read the source](index.html)
 
-Download or clone the repository and open `lab/index.html` in a browser. Start with **Apply theme**, then try **Workbench** or open the code for an individual sample. Clipboard behaviour can vary on local files; the code panel provides manual copying and an HTML download.
+Download or clone the repository, then open `lab/index.html` in a browser. Search across the entire library, filter by category, save favourites, apply a theme to the workbench, and copy or download snippets. Layouts are wireframes, not full websites. Component snippets and motion examples are original starting points, not third-party implementations.
 
-Favourites and the selected theme are stored locally in the current browser. There is no account, back end or synchronisation. The code here is original; use it as a starter and test any component in its production context.
+Favourites and the active theme stay in browser storage. No account, tracking, external runtime dependencies, or backend are required. Font licence notices are embedded in the HTML. The separately deployed ChatGPT Site is private.
