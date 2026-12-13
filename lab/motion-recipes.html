@@ -120,6 +120,7 @@ function play(r,stage,onProgress){cancel();if(reduced.matches){stage.innerHTML=f
 data.forEach((group,k)=>family.add(new Option(group.family,k)));
 function listing(){cancel();const terms=query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
  const results=records.filter(r=>(family.value===''||Number(family.value)===r.f)&&terms.every(t=>[r.name,r.family,r.move,r.example,r.id,keywords[r.f]].join(' ').toLowerCase().includes(t)));
+ if(family.value===''&&!terms.length)results.sort((a,b)=>a.j-b.j||a.f-b.f);
  const count=Math.min(limit,results.length);$('total').textContent=count+' of '+results.length+(results.length===100?' recipes':' matches');
  gallery.innerHTML=results.slice(0,count).map(r=>'<article class="card" data-id="'+r.id+'"><div class="stage">'+frame(r,.84)+'</div><div class="body"><div class="meta">'+r.id+' / '+escapeHtml(r.family)+'</div><h2>'+escapeHtml(r.name)+'</h2><p>'+escapeHtml(r.move.charAt(0).toUpperCase()+r.move.slice(1))+'.</p><div class="actions"><button class="btn" type="button" data-play="'+r.id+'" aria-label="Play '+escapeHtml(r.name)+'">Play</button><button class="btn alt" type="button" data-recipe="'+r.id+'" aria-label="Open recipe for '+escapeHtml(r.name)+'">Recipe</button></div></div></article>').join('');
  $('empty').hidden=results.length>0;$('more').hidden=count>=results.length;$('more').textContent='Show '+Math.min(12,results.length-count)+' more';}
