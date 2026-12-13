@@ -42,3 +42,9 @@
 - [The Pudding: This Is a Teenager](references/the-pudding-this-is-a-teenager.md) · Data storytelling
 - [Bruno Simon](references/bruno-simon-portfolio.md) · Experimental interaction
 - [GOV.UK](references/gov-uk-homepage.md) · Task-first navigation
+
+## AudiaOne design research
+
+- [Four colour, typography, and layout directions](research/audiaone-design-directions.md)
+- [Beyond the palette: four interactive concepts](research/audiaone-beyond-the-palette.md)
+- [Colour swatches](images/audiaone-colour-directions.png)
