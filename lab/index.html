@@ -124,10 +124,66 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </head>
 <body>
 <a class="skip" href="#library">Skip to the library</a>
-<header class="top" id="top"><div class="wrap top-row"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span> Design-Space Lab</a><nav aria-label="Page navigation"><a href="#library">Library</a><a href="#workbench">Workbench</a><a href="#about">About</a></nav></div></header>
+<header class="top" id="top"><div class="wrap top-row"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span> Design-Space Lab</a><nav aria-label="Page navigation"><a href="#directions">Art direction</a><a href="#library">Library</a><a href="#workbench">Workbench</a><a href="#about">About</a></nav></div></header>
 <main>
-<section class="hero"><div class="wrap hero-grid"><div><div class="label">100 design references · original previews</div><h1>Try the design.<br><em>Keep the code.</em></h1><p>Explore themes, page structures, controls and motion. See the source behind every example, then take what works.</p></div>
-<div class="signal" aria-hidden="true"><svg viewBox="0 0 500 245" preserveAspectRatio="none"><path d="M-20 203H105C149 203 158 164 181 130S207 69 240 69H307C339 69 346 99 369 102S397 58 421 58H510" fill="none" stroke="#9ecc67" stroke-width="2"/><path d="M-20 170H77Q121 170 141 151T190 150H242Q279 150 308 126T358 123H510" fill="none" stroke="#658a69" stroke-width="1.4" stroke-dasharray="6 6"/><circle cx="240" cy="69" r="5" fill="#cdfa72"/><circle cx="369" cy="102" r="4" fill="#b0da87"/><circle cx="421" cy="58" r="6" fill="#e0ff9e"/><rect x="306" y="27" width="52" height="25" rx="13" fill="#caeb9f"/><circle cx="346" cy="39.5" r="8" fill="#202a1e"/></svg><div class="signal-sample">✳ <span>Theme · Component · Motion</span></div></div></div></section>
+<style>
+#directions{clear:both;width:min(1320px,calc(100% - 2rem));margin:2.5rem auto 4rem;color:#171718;font-family:system-ui,sans-serif;scroll-margin-top:2rem}
+#directions *,#directions *::before{box-sizing:border-box}
+#directions .d-head{display:grid;grid-template-columns:1fr minmax(240px,360px);gap:1.3rem;align-items:end;border-top:1px solid #aaa;padding:1.35rem 0 1.5rem}
+#directions .d-head h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2.3rem,5vw,4.6rem);letter-spacing:-.06em;margin:.25rem 0;line-height:.94;color:#151515}
+#directions .d-head p{margin:0;line-height:1.55;font-size:1rem}
+#directions .d-find,#directions .d-tag{font-size:.875rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+#directions .d-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1rem}
+#directions article{margin:0;min-width:0;overflow:hidden;position:relative;isolation:isolate;border-radius:0;line-height:1.28}
+#directions article h2{font-size:clamp(1.9rem,3.7vw,3.6rem);line-height:.92;letter-spacing:-.045em;margin:.45rem 0 .7rem;color:inherit}
+#directions article p{font-size:1rem;line-height:1.42;margin:0}
+#directions .d-art{position:relative;min-height:0;overflow:hidden}#directions .d-art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#directions .d-copy{padding:1.25rem}
+#directions .alpine{grid-column:span 7;background:#f7f8f7;display:flex;flex-direction:column-reverse;justify-content:flex-end;border:1px solid #bcbdbd}
+#directions .alpine .d-art{background-position:0 0;aspect-ratio:1.62}
+#directions .alpine .d-copy{display:grid;align-items:end;column-gap:1rem;grid-template-columns:1.3fr 1fr}
+#directions .alpine .d-tag{grid-column:1/-1;color:#a42b1f}
+#directions .alpine h2{font:400 clamp(2rem,4vw,3.9rem)/.95 Georgia,serif;letter-spacing:-.055em}
+#directions .index{grid-column:span 5;display:grid;grid-template-columns:minmax(0,1fr) 1fr;background:#0a2041;color:#edf6fb;align-items:stretch}
+#directions .index .d-art{background-position:50% 0;align-self:center;aspect-ratio:1.15;margin:.85rem .85rem .85rem 0;border:1px solid #8cbdea}
+#directions .index .d-copy{align-self:center}
+#directions .index h2{font-family:Georgia,serif;font-style:italic;font-weight:400}
+#directions .index .d-tag{color:#b6dcfb}
+#directions .radio{grid-column:span 5;background:#170404;color:#fff7f0;min-height:21rem;display:flex;align-items:flex-end}
+#directions .radio .d-art{background-position:100% 0;position:absolute;inset:0;z-index:-2}
+#directions .radio::after{content:"";position:absolute;inset:20% 0 0;background:linear-gradient(transparent,#160303 78%);z-index:-1}
+#directions .radio h2{font-weight:950;text-transform:uppercase;letter-spacing:-.06em;max-width:8ch}
+#directions .radio .d-tag{color:#ff9c8e}
+#directions .shop{grid-column:span 7;display:grid;grid-template-columns:1fr 1.22fr;background:#ffe164;color:#13235c}
+#directions .shop .d-art{background-position:0 100%;aspect-ratio:1.12;align-self:center;margin:1rem;border-radius:48% 48% 2rem 2rem}
+#directions .shop .d-copy{align-self:center}
+#directions .shop h2{font-family:Georgia,serif;font-weight:800;letter-spacing:-.07em}
+#directions .field{grid-column:span 5;background:#eeead8;color:#203528;border:1px solid #c5c1ae;display:grid;grid-template-columns:1fr 1.25fr;align-items:center;padding:.7rem}
+#directions .field .d-art{background-position:50% 100%;aspect-ratio:1.17;border:1px solid #aaa88a}
+#directions .field h2{font:400 clamp(1.8rem,3.5vw,3.2rem)/.98 Georgia,serif;letter-spacing:-.05em}
+#directions .field .d-tag{font-family:monospace}
+#directions .circuit{grid-column:span 7;background:#e9e1fa;color:#261c3b;text-align:center;display:grid;justify-items:center;padding:1.3rem}
+#directions .circuit .d-art{background-position:100% 100%;width:min(85%,470px);aspect-ratio:1.65;border-radius:50%;margin:.45rem 0 0}
+#directions .circuit .d-copy{padding:.55rem 1rem}
+#directions .circuit h2{font-weight:330;letter-spacing:-.065em}
+#directions .d-foot{display:flex;flex-wrap:wrap;gap:.5rem 1rem;justify-content:space-between;padding:1rem 0;border-bottom:1px solid #aaa;font-size:.9rem}
+#directions .d-foot a{color:#191919;text-underline-offset:3px}
+@media(max-width:950px){#directions .alpine,#directions .index,#directions .radio,#directions .shop,#directions .field,#directions .circuit{grid-column:span 6}#directions .alpine .d-copy{display:block}}
+@media(max-width:650px){#directions{width:calc(100% - 1.5rem);margin:1.7rem auto 2.5rem}#directions .d-head{grid-template-columns:1fr;gap:.5rem}#directions .d-grid{display:block}#directions article{margin-bottom:.8rem}#directions article h2{font-size:clamp(2rem,9vw,3.3rem)}#directions .index .d-copy,#directions .shop .d-copy,#directions .field .d-copy{padding:.8rem}#directions .radio{min-height:18rem}}
+</style>
+<section id="directions" aria-labelledby="directions-title">
+  <header class="d-head"><div><span class="d-find">Design-Space / Art direction</span><h1 id="directions-title">Six ways to open a website</h1></div><p>Six made-up projects, each with original artwork and a different first-screen layout. The component library continues below.</p></header>
+  <div class="d-grid">
+    <article class="alpine"><div class="d-copy"><span class="d-tag">Travel journal</span><h2>Alpine Dispatch</h2><p>A panoramic lead photo, then the story. Built for travel essays and field reports.</p></div><div class="d-art" role="img" aria-label="A lone climber on a snowy alpine ridge"><svg aria-hidden="true" viewBox="0 0 512 512" preserveAspectRatio="xMidYMid slice"><image href="./assets/directions-atlas.webp" width="1536" height="1024"/></svg></div></article>
+    <article class="index"><div class="d-copy"><span class="d-tag">Digital archive</span><h2>The Quiet Index</h2><p>A narrow reading column beside an archival plate. Built for collections.</p></div><div class="d-art" role="img" aria-label="White marine plant shapes on a Prussian blue cyanotype"><svg aria-hidden="true" viewBox="512 0 512 512" preserveAspectRatio="xMidYMid slice"><image href="./assets/directions-atlas.webp" width="1536" height="1024"/></svg></div></article>
+    <article class="radio"><div class="d-copy"><span class="d-tag">Music &amp; events</span><h2>Afterhours FM</h2><p>Type over a full-bleed image. Built for a lineup, a release or a show.</p></div><div class="d-art" role="img" aria-label="A red-lit music venue with a speaker"><svg aria-hidden="true" viewBox="1024 0 512 512" preserveAspectRatio="xMidYMid slice"><image href="./assets/directions-atlas.webp" width="1536" height="1024"/></svg></div></article>
+    <article class="shop"><div class="d-copy"><span class="d-tag">Retail</span><h2>Sunday Supply</h2><p>A storefront split between a headline and an oversized product still life.</p></div><div class="d-art" role="img" aria-label="Bright tabletop still life with a blue kettle and oranges"><svg aria-hidden="true" viewBox="0 512 512 512" preserveAspectRatio="xMidYMid slice"><image href="./assets/directions-atlas.webp" width="1536" height="1024"/></svg></div></article>
+    <article class="field"><div class="d-art" role="img" aria-label="An archival graphite study of a moth and ferns"><svg aria-hidden="true" viewBox="512 512 512 512" preserveAspectRatio="xMidYMid slice"><image href="./assets/directions-atlas.webp" width="1536" height="1024"/></svg></div><div class="d-copy"><span class="d-tag">Field guide</span><h2>Field Notes</h2><p>The specimen comes first. The title and description read like a museum label.</p></div></article>
+    <article class="circuit"><div class="d-copy"><span class="d-tag">Studio portfolio</span><h2>Soft Circuit</h2><p>A centred object study with space around it. Built for a showcase.</p></div><div class="d-art" role="img" aria-label="Chrome and translucent pink glass on a pale lavender ground"><svg aria-hidden="true" viewBox="1024 512 512 512" preserveAspectRatio="xMidYMid slice"><image href="./assets/directions-atlas.webp" width="1536" height="1024"/></svg></div></article>
+  </div>
+  <div class="d-foot"><span>Original artwork generated with ChatGPT Images.</span><a href="#library">Browse all 100 patterns</a></div>
+</section>
+
 <div id="library" class="controls"><div class="wrap"><div id="filters" class="filters" role="group" aria-label="Filter by category"></div><output id="library-count" class="library-count" aria-live="polite">100 entries</output><label class="search"><span class="label">Find</span><input id="search" type="search" placeholder="Theme, toggle, animation…" autocomplete="off"></label></div></div>
 <div class="wrap">
 <section id="themes" class="zone"><div class="zone-top"><div><h2>Theme library</h2><p class="small">Twenty-four colour and typography directions. Apply one to the live workbench.</p></div></div><div id="theme-grid" class="themes"></div></section>
