@@ -10,3 +10,7 @@ A public library of website and product-design references. Each card records the
 - [Image and attribution guide](images/README.md)
 
 For an AI design brief, share the relevant card and its image, and say what must stay unchanged. Public links can be referenced by tools with web access; others can use the files as attachments.
+
+## Upstream source library
+
+[Browse the credits and reuse guide](lab/source-library/README.md) or [read the full machine-readable index](lab/source-library/catalog.json). The index links to original work and does not mirror upstream assets.
